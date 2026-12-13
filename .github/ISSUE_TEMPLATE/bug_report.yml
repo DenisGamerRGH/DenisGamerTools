@@ -1,0 +1,45 @@
+name: Bug Report
+description: Reportar um bug no Denis Gamer Tools
+title: "[BUG] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por reportar! Preencha as informações abaixo.
+        ⚠️ NÃO inclua dados pessoais, senhas ou tokens.
+  - type: input
+    id: app-version
+    attributes:
+      label: Versão do App
+      placeholder: ex. 4.10.6-beta.1
+    validations:
+      required: true
+  - type: input
+    id: android-version
+    attributes:
+      label: Versão do Android
+      placeholder: ex. Android 13
+    validations:
+      required: true
+  - type: input
+    id: device-model
+    attributes:
+      label: Modelo do Dispositivo
+      placeholder: ex. Redmi 10 2022
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do Bug
+      description: O que aconteceu? O que era esperado?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para Reproduzir
+      description: Liste os passos exatos para reproduzir o problema
+    validations:
+      required: true

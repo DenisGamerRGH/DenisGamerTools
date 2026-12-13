@@ -1,0 +1,76 @@
+# DENIS GAMER TOOLS - Public Distribution Repository
+# POSITIVE LIST: Only explicitly allowed files are tracked.
+# NEVER add source code, credentials, keystores, or private data.
+
+# Deny everything by default
+*
+
+# Allow documentation files
+!README.md
+!LICENSE.md
+!CHANGELOG.md
+!ROADMAP_PUBLICO.md
+!TERMOS_DE_USO.md
+!POLITICA_PRIVACIDADE.md
+!MANUAL_USUARIO.md
+!FAQ.md
+!SECURITY.md
+!SUPPORT.md
+!THIRD_PARTY_NOTICES.md
+!CONTRIBUTING.md
+!CHECKSUMS.md
+!.gitignore
+
+# Allow docs directory contents
+!docs/
+!docs/**/*.md
+!docs/**/*.pdf
+
+# Allow manuais directory contents
+!manuais/
+!manuais/**/*.md
+!manuais/**/*.pdf
+
+# Allow imagens directory (only safe image formats)
+!imagens/
+!imagins/**/*.png
+!imagens/**/*.jpg
+!imagens/**/*.jpeg
+!imagens/**/*.svg
+!imagens/**/*.webp
+
+# Allow relatorios-publicos directory
+!relatorios-publicos/
+!relatorios-publicos/**/*.md
+
+# Allow GitHub issue templates
+!.github/
+!.github/ISSUE_TEMPLATE/
+!.github/ISSUE_TEMPLATE/*.md
+!.github/ISSUE_TEMPLATE/*.yml
+!.github/ISSUE_TEMPLATE/*.yaml
+
+# CRITICAL DENY LIST - Never track these even if accidentally allowed above
+*.kt
+*.java
+*.rs
+*.c
+*.cpp
+*.h
+*.gradle
+*.kts
+*.properties
+*.env
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+*.sql
+*.bin
+*.log
+local.properties
+google-services.json
+*.pem
+*.key
+*.pfx

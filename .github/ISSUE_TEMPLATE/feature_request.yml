@@ -1,0 +1,23 @@
+name: Feature Request
+description: Sugerir uma melhoria ou nova funcionalidade
+title: "[FEATURE] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado pela sugestão! Descreva o caso de uso e o benefício esperado.
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição da Funcionalidade
+      description: O que você gostaria que o app fizesse?
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Caso de Uso
+      description: Em que situação essa funcionalidade seria útil?
+    validations:
+      required: true
