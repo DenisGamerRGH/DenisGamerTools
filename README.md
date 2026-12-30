@@ -1,31 +1,35 @@
 # Denis Gamer Tools
 
-**Desenvolvido por Denis Gamer RGH**
-© 2026 Denis Gamer RGH, respeitadas as licenças de terceiros.
+**Desenvolvido por Denis Gamer RGH do YouTube**
 
-Ferramentas Android para Xbox 360 RGH/JTAG. Conversão ISO/GOD, extração ZIP, FTP Gamer, USB TRANSFER, monitoramento universal e biblioteca pública comunitária.
+Ferramentas Android em desenvolvimento para trabalhar com arquivos compatíveis com Xbox 360. O projeto é independente e prioriza o uso de conteúdo próprio ou autorizado.
 
-> ⚠️ **Software proprietário de código fechado.** Este repositório contém exclusivamente documentação pública, manuais e arquivos de distribuição. O código-fonte não é aberto.
+> **Software proprietário de código fechado.** Este repositório é destinado à documentação pública e ao acompanhamento do projeto. O código-fonte não é publicado.
+
+## Estado do Beta — 30/12/2026
+
+| Frente | Situação |
+|---|---|
+| Instalação experimental | Concluída em aparelho de teste, conforme acompanhamento interno |
+| Preparação de pacotes Android | Validação estrutural em laboratório concluída |
+| Compatibilidade nativa | Alinhamento de 16 KiB validado em laboratório; execução compatível ainda pendente |
+| Homologação física funcional | Pendente |
+| Segurança, direitos de distribuição e assinatura pública | Em revisão |
+| Lançamento do Beta | **Ainda não autorizado** |
+
+A preparação em laboratório não equivale a homologação em aparelhos reais. As metas de dezembro de 2026 não resultaram em um lançamento público. Uma nova data será informada após as validações e a autorização de distribuição.
 
 ## Download
 
-| Versão | Data | Status | Link |
-|--------|------|--------|------|
-| BETA 1 | 20/12/2026 | Em preparação | — |
-| BETA 2 | 28/12/2026 | Planejada | — |
-| Oficial V1.0 | 31/01/2027 (meta) | Planejada | — |
+Não há APK ou AAB público autorizado nesta atualização. Quando uma versão for liberada, a página oficial de distribuição informará a compatibilidade, o canal de instalação e o SHA-256 correspondente.
 
-Os APKs serão disponibilizados via [GitHub Releases](../../releases) com SHA-256 e instruções de verificação.
+## Escopo e requisitos
 
-## Requisitos
-
-- Android 10 ou superior
-- Armazenamento disponível para operações
-- Conexão com internet (para biblioteca pública e suporte)
+O projeto prevê análise, gerenciamento e conversão de arquivos, além de recursos complementares. A relação definitiva de funcionalidades e os requisitos de Android serão informados para a versão efetivamente homologada. Recursos experimentais ou ainda bloqueados não devem ser considerados disponíveis.
 
 ## Documentação
 
-- [Manual do Usuário](MANUAL_USUARIO.md)
+- [Manual do Usuário](MANUAL_USUARIO.md) — preliminar, sujeito à validação
 - [FAQ](FAQ.md)
 - [Termos de Uso](TERMOS_DE_USO.md) *(pendente de aprovação)*
 - [Política de Privacidade](POLITICA_PRIVACIDADE.md) *(pendente de aprovação)*
@@ -35,14 +39,14 @@ Os APKs serão disponibilizados via [GitHub Releases](../../releases) com SHA-25
 - [Roadmap Público](ROADMAP_PUBLICO.md)
 - [Changelog](CHANGELOG.md)
 
-## Canal Oficial
+## Canal oficial
 
-📺 https://www.youtube.com/@DenisGamerOficial
+https://www.youtube.com/@DenisGamerOficial
 
-## Aviso Legal
+## Aviso legal
 
-Este projeto é independente e não possui vínculo com Microsoft, Xbox ou qualquer outra empresa. Todas as marcas registradas pertencem aos seus respectivos proprietários.
+Projeto independente, sem vínculo oficial com Microsoft ou Xbox. Respeite os direitos de terceiros; utilize apenas arquivos próprios ou autorizados.
 
 ## Licença
 
-Proprietário. Todos os direitos reservados. Ver [LICENSE.md](LICENSE.md).
+Proprietário, respeitadas as licenças de terceiros. Ver [LICENSE.md](LICENSE.md).

@@ -1,47 +1,36 @@
 # Roadmap Público — Denis Gamer Tools
 
-Última atualização: 13/12/2026
+Última atualização: 30/12/2026.
 
-## Marcos Oficiais
+## Marcos
 
-| Marco | Data Prevista | Status |
-|-------|--------------|--------|
-| BETA 1 | 20/12/2026 | Em preparação |
-| BETA 2 | 28/12/2026 | Planejada |
-| Oficial V1.0 (antecipado) | 31/01/2027 | Meta condicional |
-| Oficial V1.0 (original) | 28/02/2027 | Fallback |
+| Marco | Situação |
+|---|---|
+| Preparação e instalação experimental | Avançada; instalação registrada |
+| Validação estrutural de pacotes Android | Em laboratório |
+| Homologação funcional Android | Pendente |
+| Revisão de segurança, licenças e assinatura | Pendente |
+| Testes em grupo e distribuição do Beta | Condicionados à aprovação |
+| V1.0 oficial | Sem data confirmada |
 
-Todas as datas são condicionadas à conclusão das homologações, resolução de bloqueios e autorização de publicação.
+As datas inicialmente previstas de 20 e 28/12/2026 para as etapas Beta não se concretizaram como lançamento público. As metas históricas de janeiro e fevereiro de 2027 não são datas garantidas.
 
-## BETA 1 — Escopo Congelado
+## Prioridades imediatas
 
-- Conversão ISO/GOD com nome personalizado
-- Extração ZIP
-- FTP Gamer
-- USB TRANSFER
-- Monitoramento Universal
-- Central de Suporte V1.0
-- Biblioteca Pública RGH
-- CAPTCHA Turnstile
-- Validação Xbox 360
+1. Concluir a homologação funcional em aparelhos de teste.
+2. Validar a compatibilidade Android e os artefatos destinados à distribuição.
+3. Concluir as revisões de segurança, privacidade e direitos autorais.
+4. Preparar uma versão candidata, instruções, suporte e distribuição de testes autorizada.
+5. Divulgar a versão somente após aprovação dos critérios aplicáveis.
 
-❌ Nenhuma nova funcionalidade antes do lançamento.
+O escopo planejado do Beta inclui ferramentas de análise, gerenciamento e conversão de arquivos, extração ZIP e recursos complementares. Somente funções confirmadas serão anunciadas como disponíveis.
 
-## Projetos Futuros (Pós-BETA)
+## Projetos futuros (após o Beta)
 
-Os seguintes sistemas foram aprovados para implementação após o lançamento da BETA 1:
+- Denis Account System V1.0
+- Denis Performance Engine V1.0
+- Denis Language System V1.0
 
-### Denis Account System V1.0
-Cadastro gratuito, login, painel individual, gerenciamento de jogos, suporte, notificações, sincronização e privacidade.
+Nenhum destes sistemas é anunciado como disponível no Beta.
 
-### Denis Performance Engine V1.0
-Modos Inteligente, Econômico, Equilibrado e Turbo. Otimização de CPU, RAM, bateria e proteção térmica. Compatível com celulares de entrada.
-
-### Denis Language System V1.0
-Português brasileiro, inglês e espanhol integrais. Seleção automática conforme idioma do Android. Fallback para PT-BR.
-
-⚠️ Nenhum destes sistemas está incluído na BETA 1.
-
-## Histórico de Versões
-
-Consulte [CHANGELOG.md](CHANGELOG.md) para detalhes de cada versão.
+Consulte o [changelog](CHANGELOG.md) para acompanhar os avanços públicos.
